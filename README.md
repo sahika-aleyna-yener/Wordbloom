@@ -16,8 +16,17 @@
 - **Seslendirme:** Tarayıcının yerleşik sesleriyle (en-US, de-DE, ko-KR).
 - **İlerleme:** Seri, günlük tekrar grafiği, doğru hatırlama oranı, dillere göre dağılım ve inatçı kelimeler.
 - **Filiz:** Kelimeler ustalaştıkça büyüyüp çiçek açan maskot.
+- **Hangul'u sıfırdan öğren 한글:** 9 kısa ders (ünlüler, ünsüzler, çift ünsüzler, birleşik ünlüler, hece kurma, alt ünsüz/batchim, ilk kelimeler). Her derste sesli öğrenme kartları ve alıştırma (harf→okunuş, okunuş→harf, dinle-seç, hece birleştirme) var; yanlışlar sonda tekrar gelir.
+- **Hece atölyesi:** Ünsüz + ünlü + alt ünsüz seçerek kendi heceni kur, okunuşunu gör ve dinle. Dokun-dinle harf tablosu da var.
+- **İzle & dinle:** İngilizce, Almanca ve Korece için seviyeye (A1–C1) ve türe göre 66 video önerisi: çizgi filmler, ders kanalları, şarkılar, kolay haberler, belgeseller.
+- **Günlük hedef:** Ana sayfada hedef halkası; hedefi Ayarlar'dan değiştirebilirsin.
+- **Rozetler:** Seri, kelime sayısı, ustalık, Hangul ve oyun rozetleri.
+- **Eşleştir:** Kendi kelimelerinle zamana karşı eşleştirme oyunu; hatasız en iyi süren kaydedilir.
 
 ## Kullanım
+
+Canlı sürüm: https://sahika-aleyna-yener.github.io/Wordbloom/
+
 
 1. `index.html` dosyasını indir ve bilgisayarında bir klasöre koy.
 2. **Chrome** veya **Edge** ile aç.

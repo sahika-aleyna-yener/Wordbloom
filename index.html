@@ -129,6 +129,7 @@ h3{font-size:17px;margin:0}
 .info dt{color:var(--muted)} .info dd{margin:0;font-weight:500}
 .tip{background:var(--peach-soft);border-radius:16px;padding:12px 14px;text-align:left;font-size:14px;width:100%;line-height:1.45}
 .tip.src{background:var(--lav-soft)}
+.tip strong{font-weight:700}
 .tip b{display:block;font-size:12px;margin-bottom:3px;color:var(--peach)}
 .tip.src b{color:var(--lav)}
 .rate{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
@@ -209,6 +210,102 @@ select.input{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xml
   .hero .mascot{width:104px}
   .word{font-size:38px}
 }
+/* hangul */
+.hg-cta{display:flex;align-items:center;gap:14px;width:100%;text-align:left;margin-top:12px;background:var(--card);border:1px solid #fff;border-radius:22px;padding:14px 16px;box-shadow:var(--shadow);transition:transform .15s}
+.hg-cta:hover{transform:translateY(-2px)}
+.hg-cta b{font-family:var(--serif);font-weight:500;font-size:17px}
+.hg-mark{width:54px;height:54px;border-radius:18px;flex:none;display:grid;place-items:center;background:linear-gradient(145deg,#ffd3e2,#ffe9d9);font-family:'Noto Sans KR',var(--sans);font-weight:700;font-size:17px;color:var(--pink)}
+.hg-arrow{font-size:24px;color:var(--pink-2)}
+.hg-row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 6px;border-bottom:1px solid var(--line)}
+.hg-row:last-child{border:0}
+.hg-row .t{font-weight:600;font-size:15px}
+.hg-num{width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);font-weight:700;font-size:13px;color:var(--muted)}
+.hg-row.done .hg-num{background:var(--mint-soft);color:var(--mint);box-shadow:none}
+.hg-row.next .hg-num{background:linear-gradient(145deg,#ff92b6,#f06f9c);color:#fff;box-shadow:none}
+.hg-prev{font-size:13px;color:var(--muted);letter-spacing:.12em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.hglyph{font-size:96px;line-height:1.1;margin:18px 0 0;font-weight:500;color:var(--text)}
+.hglyph.w{font-size:54px;margin-top:26px}
+.hglyph.lat{font-family:var(--serif);font-size:58px;margin-top:16px}
+.hg-roman{font-family:var(--serif);font-size:24px;color:var(--pink)}
+.hg-parts{display:flex;align-items:center;gap:8px;font-size:22px;margin:4px 0}
+.hg-parts span{background:#fff;border-radius:12px;padding:4px 12px;box-shadow:inset 0 0 0 1.5px var(--line)}
+.hg-parts span.on{background:var(--pink-soft);box-shadow:none;color:var(--pink);font-weight:700}
+.hg-parts span.q{background:var(--lav-soft);color:var(--lav);box-shadow:none;font-weight:700}
+.hg-parts i{font-style:normal;color:var(--muted)}
+.hg-parts.big{font-size:40px;margin:22px 0 8px}
+.hg-parts.big span{padding:6px 16px;border-radius:16px}
+.hg-listen{width:110px;height:110px;border-radius:50%;margin:18px auto 4px;display:grid;place-items:center;background:linear-gradient(145deg,#ff92b6,#f06f9c);color:#fff;box-shadow:0 16px 30px -12px rgba(240,111,156,.9)}
+.hg-listen svg{width:46px;height:46px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.hg-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.hg-opt{position:relative;background:#fff;border-radius:20px;padding:18px 10px;font-size:20px;font-weight:600;box-shadow:var(--shadow);border:2px solid transparent;transition:transform .12s,border .12s}
+.hg-opt.ko{font-size:34px;padding:12px 10px}
+.hg-opt small{position:absolute;left:12px;top:9px;font-size:11px;color:var(--muted);font-weight:600;font-family:var(--sans)}
+.hg-opt:not(:disabled):hover{transform:translateY(-2px);border-color:var(--pink-2)}
+.hg-opt.right{background:var(--mint-soft);border-color:var(--mint);color:#24935c}
+.hg-opt.wrong{background:var(--pink-soft);border-color:#e4557c;color:#d24c79}
+.hg-opt.dim{opacity:.45}
+.hg-opt:disabled{cursor:default}
+.hg-score{font-family:var(--serif);font-size:56px;line-height:1;color:var(--pink)}
+.btn .spk{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hc-out{display:flex;gap:18px;align-items:center;margin-bottom:6px}
+.hc-big{width:118px;height:118px;flex:none;border-radius:26px;display:grid;place-items:center;font-size:72px;background:linear-gradient(145deg,#ffe0eb,#fff1e8);color:var(--text)}
+.hc-roman{font-family:var(--serif);font-size:28px;color:var(--pink);line-height:1}
+.hc-lbl{margin:14px 0 8px;font-weight:600}
+.hc-chips{display:flex;flex-wrap:wrap;gap:6px}
+.hc-chip{min-width:38px;height:38px;border-radius:12px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line);font-size:18px;padding:0 8px}
+.hc-chip.on{background:var(--pink);color:#fff;box-shadow:0 6px 14px -6px rgba(240,111,156,.9)}
+.jamo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:8px}
+.jamo{background:#fff;border-radius:14px;padding:8px 4px 6px;box-shadow:inset 0 0 0 1.5px var(--line);display:flex;flex-direction:column;align-items:center;gap:1px;transition:transform .12s}
+.jamo:hover{transform:translateY(-2px)}
+.jamo b{font-size:24px;font-weight:500}
+.jamo small{font-size:11px;color:var(--muted);font-family:var(--sans)}
+/* keşfet, hedef, izle, ödüller, eşleştir */
+.goal{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px 16px;position:relative}
+.goal b{font-family:var(--serif);font-weight:500;font-size:17px}
+.goal .ring{width:58px;height:58px;flex:none;transform:rotate(-90deg)}
+.goal .ring circle{fill:none;stroke-width:7}
+.goal .ring .bg{stroke:#f6e3eb}
+.goal .ring .fg{stroke:var(--pink);stroke-linecap:round;transition:stroke-dashoffset .5s}
+.goal.done .ring .fg{stroke:var(--mint)}
+.goal .ring-n{position:absolute;left:16px;width:58px;text-align:center;font-weight:700;font-size:13px;color:var(--pink)}
+.goal.done .ring-n{color:var(--mint);font-size:20px}
+.x-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.x-tile{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;background:var(--card);border:1px solid #fff;border-radius:22px;padding:14px 15px;box-shadow:var(--shadow);transition:transform .15s}
+.x-tile:hover{transform:translateY(-2px)}
+.x-tile b{font-family:var(--serif);font-weight:500;font-size:16px;margin-top:4px}
+.x-em{font-size:26px;line-height:1.2}
+.w-chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 0}
+.w-chip{background:#fff;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600;color:var(--muted);box-shadow:inset 0 0 0 1.5px var(--line)}
+.w-chip.on{background:var(--pink);color:#fff;box-shadow:none}
+.w-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.w-card{display:flex;flex-direction:column;gap:4px;background:var(--card);border:1px solid #fff;border-radius:20px;padding:13px 14px;box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:transform .15s}
+.w-card:hover{transform:translateY(-2px)}
+.w-card .em{font-size:24px}
+.w-card b{font-size:14.5px;margin-top:2px}
+.w-card p{margin:0;font-size:12.5px;line-height:1.45;color:#8a7480;flex:1}
+.w-foot{display:flex;justify-content:space-between;gap:6px;font-size:12px;color:var(--muted);margin-top:6px}
+.w-go{color:#e0483e;font-weight:700;white-space:nowrap}
+.lvtag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:7px;background:var(--lav-soft);color:var(--lav);margin-left:3px}
+.lvtag.on{background:var(--pink);color:#fff}
+.goal-sum{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin-bottom:14px}
+.goal-sum .big{font-size:30px;line-height:1.1;color:var(--pink)}
+.badge-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.badge-card{background:var(--card);border:1px solid #fff;border-radius:20px;padding:14px;box-shadow:var(--shadow);text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px;filter:grayscale(.9);opacity:.75}
+.badge-card.on{filter:none;opacity:1;background:linear-gradient(160deg,#fff,#fff0f5)}
+.badge-card .bar{width:100%}
+.b-em{font-size:34px;line-height:1.2;margin-bottom:4px;font-weight:700;color:var(--pink)}
+.badge-card b{font-size:14px}
+.m-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.m-col{display:flex;flex-direction:column;gap:8px}
+.m-tile{position:relative;background:#fff;border-radius:16px;padding:14px 10px;min-height:58px;font-weight:600;font-size:16px;box-shadow:var(--shadow);border:2px solid transparent;transition:transform .12s,opacity .3s,border .12s;display:flex;align-items:center;justify-content:center;gap:6px;text-align:center}
+.m-tile .badge{position:absolute;left:6px;top:5px;font-size:8.5px;padding:2px 5px}
+.m-tile.mean{font-size:14px;font-weight:500}
+.m-tile:not(:disabled):hover{transform:translateY(-2px)}
+.m-tile.sel{border-color:var(--pink);background:var(--pink-soft)}
+.m-tile.bad{border-color:#e4557c;background:var(--pink-soft);animation:shake .35s}
+.m-tile.ok{background:var(--mint-soft);color:#24935c;opacity:.45;box-shadow:none}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@media (max-width:420px){.w-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -249,7 +346,7 @@ const EXTRA = {
 const POS = ['', 'isim', 'fiil', 'sıfat', 'zarf', 'zamir', 'edat', 'bağlaç', 'ünlem', 'ifade/kalıp', 'phrasal verb', 'deyim', 'diğer'];
 const OX_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const LEVELS = ['', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-const DEFAULTS = { name: 'Şahika', apiKey: '', model: 'claude-haiku-5-5', newPerDay: { en: 10, de: 10, ko: 10 }, maxReviews: 200, showRoman: true, production: true, enrich: true };
+const DEFAULTS = { name: '', apiKey: '', model: 'claude-haiku-5-5', newPerDay: { en: 10, de: 10, ko: 10 }, maxReviews: 200, dailyGoal: 20, showRoman: true, production: true, enrich: true };
 const DAY = 864e5, MIN = 6e4;
 
 /* ================== Yardımcılar ================== */
@@ -377,7 +474,7 @@ async function init() {
       if (!state.persisted) state.persisted = await navigator.storage.persist();
     }
   } catch { }
-  render();
+  render(); checkBadges();
 }
 
 async function saveSettings() { await DB.put('meta', state.settings, 'settings'); scheduleBackup(); }
@@ -515,10 +612,10 @@ const ic = {
 
 /* ================== Görünümler ================== */
 function render() {
-  const views = { home: vHome, study: vStudy, add: vAdd, words: vWords, progress: vProgress, settings: vSettings, lists: vLists };
+  const views = { home: vHome, study: vStudy, add: vAdd, words: vWords, progress: vProgress, settings: vSettings, lists: vLists, hangul: vHangul, hlesson: vHLesson, watch: vWatch, rewards: vRewards, match: vMatch };
   $('#app').innerHTML = views[state.view]();
   const nav = $('#nav');
-  if (state.view === 'study') { nav.style.display = 'none'; setTimeout(() => $('#ans')?.focus(), 30); }
+  if (state.view === 'study' || state.view === 'hlesson' || state.view === 'match') { nav.style.display = 'none'; setTimeout(() => $('#ans')?.focus(), 30); }
   else { nav.style.display = 'flex'; nav.innerHTML = navHtml(); }
 }
 function go(v) { state.view = v; render(); window.scrollTo({ top: 0 }); }
@@ -573,8 +670,10 @@ function vHome() {
     <div class="week">${week}</div>
     ${banner}
     <div class="hero pop">${hero}<div class="mascot">${mascot(lvl, studied || total === 0 ? 'happy' : 'normal')}</div></div>
+    ${all.total ? goalCard() : ''}
     <div class="sec"><h2>Dillerim</h2>${all.total ? '<button class="link" data-act="go" data-view="words">Tüm kelimeler ›</button>' : ''}</div>
     <div class="langs">${langCards}</div>
+    ${exploreHtml()}
     <div class="sec"><h2>Haftalık tekrar</h2><button class="link" data-act="go" data-view="progress">Detay ›</button></div>
     <div class="card">${barsHtml(perDay(7))}</div>`;
 }
@@ -985,6 +1084,7 @@ function vSettings() {
     <div class="card"><div class="subhead">Çalışma</div>
       <label class="small muted">Günlük yeni kelime</label>
       <div class="grid2" style="grid-template-columns:repeat(3,1fr);margin-top:6px">${Object.entries(LANGS).map(([k, L]) => `<div class="field"><label>${L.name}</label><input class="input" type="number" min="0" max="100" data-s="new-${k}" value="${s.newPerDay[k]}"></div>`).join('')}</div>
+      <div class="field"><label>Günlük hedef (tekrar)</label><input class="input" type="number" min="5" max="500" data-s="dailyGoal" value="${s.dailyGoal}"></div>
       <div class="field"><label>Günlük en fazla tekrar</label><input class="input" type="number" min="10" max="2000" data-s="maxReviews" value="${s.maxReviews}"></div>
       <div class="set-row"><div><div class="t">Yazarak cevaplama kartları</div><div class="d">Kelimeyi tanımayı öğrendikten sonra Türkçesinden yazarak üretmeyi de çalış.</div></div>${sw('production', s.production)}</div>
       <div class="set-row"><div><div class="t">Korece okunuşu göster</div><div class="d">Hangul okuman güçlendikçe kapatabilirsin.</div></div>${sw('showRoman', s.showRoman)}</div></div>
@@ -1015,7 +1115,7 @@ function exportData() {
 }
 async function writeFile(dir, name, text) { const fh = await dir.getFileHandle(name, { create: true }); const w = await fh.createWritable(); await w.write(text); await w.close(); }
 let bTimer = null;
-function scheduleBackup() { clearTimeout(bTimer); bTimer = setTimeout(() => { bTimer = null; doBackup(false); }, 3000); }
+let badgeTimer; function scheduleBackup() { clearTimeout(badgeTimer); badgeTimer = setTimeout(checkBadges, 400); clearTimeout(bTimer); bTimer = setTimeout(() => { bTimer = null; doBackup(false); }, 3000); }
 async function doBackup(manual) {
   if (!state.dirHandle) { if (manual) toast('Önce bir yedek klasörü seç'); return false; }
   if (!manual && state.entries.size === 0) return false; // boş veriyle eski yedeğin üzerine yazma
@@ -1122,6 +1222,499 @@ async function loadSamples() {
   scheduleBackup(); toast(n ? `${n} örnek kelime eklendi 🌱` : 'Örnekler zaten ekli'); render();
 }
 
+/* ================== Hangul: sıfırdan alfabe ================== */
+const HL = [
+  { id: 'v1', t: 'Temel ünlüler', e: '🌱', type: 'jamo', d: 'Hangul\'un 6 temel ünlüsü üç parçadan doğar: gök (kısa çizgi), yer (ㅡ) ve insan (ㅣ).', items: [
+    { g: 'ㅏ', r: 'a', s: '아', h: 'Türkçedeki "a". Dik çizginin sağında kısa bir çizgi var.' },
+    { g: 'ㅓ', r: 'eo', s: '어', h: 'Ağzı açık bir "o", "a" ile "o" arası. Kısa çizgi bu sefer solda.' },
+    { g: 'ㅗ', r: 'o', s: '오', h: 'Dudaklar yuvarlak bir "o". Kısa çizgi yukarı bakıyor.' },
+    { g: 'ㅜ', r: 'u', s: '우', h: 'Türkçedeki "u". Kısa çizgi aşağı bakıyor.' },
+    { g: 'ㅡ', r: 'eu', s: '으', h: 'Türkçedeki "ı"ya çok yakın. Düz bir yer çizgisi.' },
+    { g: 'ㅣ', r: 'i', s: '이', h: 'Türkçedeki "i". Dik duran bir insan gibi.' },
+  ] },
+  { id: 'v2', t: 'Y\'li ünlüler', e: '✨', type: 'jamo', d: 'Kısa çizgiyi ikiye çıkarınca sesin başına "y" eklenir. Hepsi bu kadar!', items: [
+    { g: 'ㅑ', r: 'ya', s: '야', h: 'ㅏ + bir çizgi daha = "ya".' },
+    { g: 'ㅕ', r: 'yeo', s: '여', h: 'ㅓ + bir çizgi daha = "yeo" (açık bir "yo").' },
+    { g: 'ㅛ', r: 'yo', s: '요', h: 'ㅗ + bir çizgi daha = "yo". Kibar konuşmanın sonundaki 요 bu.' },
+    { g: 'ㅠ', r: 'yu', s: '유', h: 'ㅜ + bir çizgi daha = "yu".' },
+  ] },
+  { id: 'c1', t: 'Temel ünsüzler 1', e: '🌿', type: 'jamo', d: 'Ünsüzlerin şekli, sesi çıkarırken ağzın ve dilin aldığı şekilden gelir.', items: [
+    { g: 'ㄱ', r: 'g / k', s: '가', h: 'Kelime başında "k" ile "g" arası, iki ünlü arasında "g". Dil kökünün damağa değişini çizer.' },
+    { g: 'ㄴ', r: 'n', s: '나', h: '"n". Dil ucu üst dişlerin arkasına değer.' },
+    { g: 'ㄷ', r: 'd / t', s: '다', h: 'Kelime başında "t" ile "d" arası, ünlüler arasında "d". ㄴ\'nin üstüne bir çizgi.' },
+    { g: 'ㄹ', r: 'r / l', s: '라', h: 'Ünlüden önce hafif bir "r", hece sonunda "l".' },
+    { g: 'ㅁ', r: 'm', s: '마', h: '"m". Kapalı dudaklar, yani kare bir ağız.' },
+    { g: 'ㅂ', r: 'b / p', s: '바', h: 'Kelime başında "p" ile "b" arası, ünlüler arasında "b".' },
+    { g: 'ㅅ', r: 's', s: '사', h: '"s". Bir diş şekli. ㅣ\'den önce "ş"ye kayar: 시 = "şi".' },
+  ] },
+  { id: 'c2', t: 'Temel ünsüzler 2', e: '🍃', type: 'jamo', d: 'ㅇ\'nun iki görevi var. ㅊ ㅋ ㅌ ㅍ ise nefesli harfler: söylerken ağzından hava çıktığını hissedersin.', items: [
+    { g: 'ㅇ', r: '– / ng', s: '아', h: 'Hece başında sessizdir, sadece yer tutar (아 = "a"). Hece sonunda "ng" okunur.' },
+    { g: 'ㅈ', r: 'j', s: '자', h: 'Türkçedeki "c" (cam). ㅅ\'nin üstüne bir çizgi.' },
+    { g: 'ㅊ', r: 'ch', s: '차', h: 'Nefesli bir "ç" (çay). ㅈ\'nin üstüne bir çizgi daha.' },
+    { g: 'ㅋ', r: 'k', s: '카', h: 'Nefesli, güçlü bir "k". ㄱ + bir çizgi.' },
+    { g: 'ㅌ', r: 't', s: '타', h: 'Nefesli, güçlü bir "t". ㄷ + bir çizgi.' },
+    { g: 'ㅍ', r: 'p', s: '파', h: 'Nefesli, güçlü bir "p".' },
+    { g: 'ㅎ', r: 'h', s: '하', h: 'Türkçedeki "h".' },
+  ] },
+  { id: 's1', t: 'Hece kurma', e: '🧩', type: 'syl', d: 'Korece harfler yan yana dizilmez, bloklar halinde yazılır: ünsüz + ünlü = bir hece.', items: [
+    { g: '가', r: 'ga', p: 'ㄱ + ㅏ', h: 'Dik ünlüler (ㅏ ㅓ ㅣ ㅑ ㅕ) ünsüzün sağına gelir.' },
+    { g: '나', r: 'na', p: 'ㄴ + ㅏ', h: 'ㅏ dik bir ünlü, sağa gelir: 나.' },
+    { g: '머', r: 'meo', p: 'ㅁ + ㅓ', h: 'ㅓ da dik, ㅁ\'nin sağına yazılır.' },
+    { g: '시', r: 'si', p: 'ㅅ + ㅣ', h: '"şi" gibi okunur.' },
+    { g: '고', r: 'go', p: 'ㄱ + ㅗ', h: 'Yatay ünlüler (ㅗ ㅜ ㅡ ㅛ ㅠ) ünsüzün altına gelir.' },
+    { g: '누', r: 'nu', p: 'ㄴ + ㅜ', h: 'ㅜ yatay, alta gelir: 누.' },
+    { g: '아', r: 'a', p: 'ㅇ + ㅏ', h: 'Ünlüyle başlayan hecede ㅇ yer tutar. Bir hece hiçbir zaman sadece ünlüyle yazılmaz.' },
+    { g: '우', r: 'u', p: 'ㅇ + ㅜ', h: 'Sessiz ㅇ + alta gelen ㅜ.' },
+    { g: '하', r: 'ha', p: 'ㅎ + ㅏ', h: '하 çok sık geçer: 하다 = yapmak.' },
+    { g: '초', r: 'cho', p: 'ㅊ + ㅗ', h: 'Nefesli ㅊ + alta gelen ㅗ.' },
+  ] },
+  { id: 'c3', t: 'Çift ünsüzler', e: '💪', type: 'jamo', d: 'Harf ikiye katlanınca nefes vermeden, gergin ve sert söylenir.', items: [
+    { g: 'ㄲ', r: 'kk', s: '까', h: 'Gergin, nefessiz bir "k". 까 ile 카 arasındaki farkı dinle.' },
+    { g: 'ㄸ', r: 'tt', s: '따', h: 'Gergin, nefessiz bir "t".' },
+    { g: 'ㅃ', r: 'pp', s: '빠', h: 'Gergin, nefessiz bir "p". 빵 = ekmek.' },
+    { g: 'ㅆ', r: 'ss', s: '싸', h: 'Gergin, keskin bir "s". 싸다 = ucuz.' },
+    { g: 'ㅉ', r: 'jj', s: '짜', h: 'Gergin bir "c/ç". 짜다 = tuzlu.' },
+  ] },
+  { id: 'v3', t: 'Birleşik ünlüler', e: '🌸', type: 'jamo', d: 'İki ünlü birleşip yeni bir ses olur. Parçalarından tahmin edebildiğin için sandığından kolay!', items: [
+    { g: 'ㅐ', r: 'ae', s: '애', h: 'Açık bir "e". Bugün ㅔ ile neredeyse aynı okunur.' },
+    { g: 'ㅔ', r: 'e', s: '에', h: 'Türkçedeki "e".' },
+    { g: 'ㅒ', r: 'yae', s: '얘', h: '"ye". Az kullanılır.' },
+    { g: 'ㅖ', r: 'ye', s: '예', h: '"ye". 예 = evet (kibar).' },
+    { g: 'ㅘ', r: 'wa', s: '와', h: 'ㅗ + ㅏ = "wa".' },
+    { g: 'ㅙ', r: 'wae', s: '왜', h: 'ㅗ + ㅐ = "we". 왜 = neden?' },
+    { g: 'ㅚ', r: 'oe', s: '외', h: 'ㅗ + ㅣ, bugün "we" gibi okunur.' },
+    { g: 'ㅝ', r: 'wo', s: '워', h: 'ㅜ + ㅓ = "wo".' },
+    { g: 'ㅞ', r: 'we', s: '웨', h: 'ㅜ + ㅔ = "we".' },
+    { g: 'ㅟ', r: 'wi', s: '위', h: 'ㅜ + ㅣ = "wi". 위 = üst.' },
+    { g: 'ㅢ', r: 'ui', s: '의', h: 'ㅡ + ㅣ, hızlıca "ıi". İyelik eki olan 의 çoğu zaman "e" okunur.' },
+  ] },
+  { id: 'b1', t: 'Alt ünsüz (batchim)', e: '🏠', type: 'syl', d: 'Hecenin altına bir ünsüz daha gelebilir. Hece sonunda yalnızca 7 ses var: k, n, t, l, m, p, ng.', items: [
+    { g: '각', r: 'gak', p: '가 + ㄱ', h: 'Altta ㄱ, ㅋ veya ㄲ varsa "k" okunur.' },
+    { g: '안', r: 'an', p: '아 + ㄴ', h: 'Alttaki ㄴ "n" okunur. 안녕 = merhaba.' },
+    { g: '곧', r: 'got', p: '고 + ㄷ', h: 'Alttaki ㄷ ㅅ ㅈ ㅊ ㅌ ㅎ ㅆ\'nin hepsi "t" okunur. 곧 = birazdan.' },
+    { g: '옷', r: 'ot', p: '오 + ㅅ', h: 'ㅅ hece sonunda "t" okunur: 옷 = kıyafet.' },
+    { g: '말', r: 'mal', p: '마 + ㄹ', h: 'Alttaki ㄹ "l" okunur. 말 = at, söz.' },
+    { g: '밤', r: 'bam', p: '바 + ㅁ', h: 'Alttaki ㅁ "m" okunur. 밤 = gece.' },
+    { g: '밥', r: 'bap', p: '바 + ㅂ', h: 'Altta ㅂ veya ㅍ varsa "p" okunur. 밥 = pilav, yemek.' },
+    { g: '강', r: 'gang', p: '가 + ㅇ', h: 'Alttaki ㅇ "ng" okunur. 강 = nehir.' },
+    { g: '꽃', r: 'kkot', p: '꼬 + ㅊ', h: 'ㅊ hece sonunda "t" okunur: 꽃 = çiçek 🌸' },
+  ] },
+  { id: 'w1', t: 'İlk kelimeleri oku', e: '📖', type: 'word', d: 'Artık okuyabilirsin! Harfleri birleştirip gerçek kelimeleri çöz.', items: [
+    { g: '한국', r: 'hanguk', m: 'Kore' },
+    { g: '한글', r: 'hangeul', m: 'Kore alfabesi' },
+    { g: '사랑', r: 'sarang', m: 'sevgi, aşk' },
+    { g: '친구', r: 'chingu', m: 'arkadaş' },
+    { g: '우유', r: 'uyu', m: 'süt' },
+    { g: '나무', r: 'namu', m: 'ağaç' },
+    { g: '바다', r: 'bada', m: 'deniz' },
+    { g: '커피', r: 'keopi', m: 'kahve' },
+    { g: '엄마', r: 'eomma', m: 'anne' },
+    { g: '고양이', r: 'goyangi', m: 'kedi' },
+    { g: '감사합니다', r: 'gamsahamnida', m: 'teşekkür ederim' },
+    { g: '안녕하세요', r: 'annyeonghaseyo', m: 'merhaba' },
+  ] },
+];
+const HC_L = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'.split('');
+const HC_LR = ['g', 'kk', 'n', 'd', 'tt', 'r', 'm', 'b', 'pp', 's', 'ss', '', 'j', 'jj', 'ch', 'k', 't', 'p', 'h'];
+const HC_V = 'ㅏㅐㅑㅒㅓㅔㅕㅖㅗㅘㅙㅚㅛㅜㅝㅞㅟㅠㅡㅢㅣ'.split('');
+const HC_VR = ['a', 'ae', 'ya', 'yae', 'eo', 'e', 'yeo', 'ye', 'o', 'wa', 'wae', 'oe', 'yo', 'u', 'wo', 'we', 'wi', 'yu', 'eu', 'ui', 'i'];
+const HC_T = [['', 0, ''], ['ㄱ', 1, 'k'], ['ㄲ', 2, 'k'], ['ㄴ', 4, 'n'], ['ㄷ', 7, 't'], ['ㄹ', 8, 'l'], ['ㅁ', 16, 'm'], ['ㅂ', 17, 'p'], ['ㅅ', 19, 't'], ['ㅆ', 20, 't'], ['ㅇ', 21, 'ng'], ['ㅈ', 22, 't'], ['ㅊ', 23, 't'], ['ㅋ', 24, 'k'], ['ㅌ', 25, 't'], ['ㅍ', 26, 'p'], ['ㅎ', 27, 't']];
+const HC_HORIZ = 'ㅗㅛㅜㅠㅡ', HC_MIX = 'ㅘㅙㅚㅝㅞㅟㅢ';
+state.hc = { l: 0, v: 0, t: 0 };
+state.hl = null;
+
+const hScores = () => state.settings.hangul || {};
+const hDone = id => (hScores()[id] || 0) >= 70;
+const hShuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const hKoVoice = () => 'speechSynthesis' in window && speechSynthesis.getVoices().some(v => v.lang && v.lang.toLowerCase().startsWith('ko'));
+function speakKo(text) {
+  if (!('speechSynthesis' in window)) { toast('Bu tarayıcı seslendirmeyi desteklemiyor'); return; }
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text); u.lang = 'ko-KR'; u.rate = .8;
+  const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith('ko'));
+  if (v) u.voice = v; else if (!speakKo.warned) { speakKo.warned = true; toast('Korece ses bulunamadı. Cihazına Korece ses paketi ekleyebilirsin.'); }
+  speechSynthesis.speak(u);
+}
+const hSay = it => it.s || it.g;
+
+function hangulCta() {
+  const n = HL.filter(l => hDone(l.id)).length;
+  return `<button class="hg-cta" data-act="go" data-view="hangul"><span class="hg-mark">한글</span>
+    <div style="flex:1;min-width:0"><b>Hangul'u sıfırdan öğren</b><div class="small muted">${n ? `${n}/${HL.length} ders tamam` : 'Harfler, heceler, ilk kelimeler'} · ${HL.length} kısa ders</div>
+    <div class="bar" style="margin-top:8px"><i style="width:${n / HL.length * 100}%;background:var(--pink)"></i></div></div><span class="hg-arrow">›</span></button>`;
+}
+
+function vHangul() {
+  const sc = hScores(); const n = HL.filter(l => hDone(l.id)).length;
+  const next = HL.find(l => !hDone(l.id));
+  const rows = HL.map((l, i) => {
+    const done = hDone(l.id), s = sc[l.id];
+    return `<button class="hg-row ${done ? 'done' : ''} ${next && next.id === l.id ? 'next' : ''}" data-act="hOpen" data-id="${l.id}">
+      <span class="hg-num">${done ? '✓' : i + 1}</span>
+      <div style="flex:1;min-width:0"><div class="t">${l.e} ${l.t}</div><div class="hg-prev ko-text">${l.items.slice(0, 7).map(x => esc(x.g)).join(' ')}</div></div>
+      <span class="small ${done ? '' : 'muted'}" style="${done ? 'color:var(--mint);font-weight:700' : ''}">${s ? '%' + s : next && next.id === l.id ? 'Sıradaki' : ''}</span></button>`;
+  }).join('');
+  const { l, v, t } = state.hc; const T = HC_T[t];
+  const ch = String.fromCharCode(0xAC00 + (l * 21 + v) * 28 + T[1]);
+  const roman = HC_LR[l] + HC_VR[v] + T[2];
+  const vp = HC_HORIZ.includes(HC_V[v]) ? 'ünlü ünsüzün altına gelir' : HC_MIX.includes(HC_V[v]) ? 'birleşik ünlü ünsüzü alttan ve sağdan sarar' : 'ünlü ünsüzün sağına gelir';
+  const chips = (arr, key, cur) => arr.map((x, i) => `<button class="hc-chip ko-text ${i === cur ? 'on' : ''}" data-act="hComp" data-k="${key}" data-i="${i}">${x || '∅'}</button>`).join('');
+  const jamo = HL.filter(x => x.type === 'jamo');
+  const table = (ids, title) => `<div class="small muted" style="margin:10px 0 8px;font-weight:600">${title}</div><div class="jamo-grid">${jamo.filter(x => ids.includes(x.id)).flatMap(x => x.items).map(x => `<button class="jamo ko-text" data-act="hSpeak" data-t="${esc(hSay(x))}"><b>${x.g}</b><small>${esc(x.r)}</small></button>`).join('')}</div>`;
+  return `<div class="topbar"><button class="iconbtn" data-act="go" data-view="home">${ic.back}</button><h1 style="font-size:26px">Hangul <span class="ko-text" style="font-size:22px;color:var(--pink)">한글</span></h1></div>
+    <div class="hero pop" style="margin-bottom:6px"><div class="txt"><span class="pill">🇰🇷 Sıfırdan Korece okuma</span>
+      <h2 style="margin:12px 0 6px;font-size:22px">${n === HL.length ? 'Hangul\'u öğrendin! 🎉' : n ? 'Harika gidiyorsun!' : '24 harf, birkaç kural'}</h2>
+      <p class="small" style="margin:0 0 14px;opacity:.75;line-height:1.45">${n === HL.length ? 'Artık Korece kelimeleri okuyabilirsin. Kelimelerine Korece eklemeye ne dersin?' : 'Hangul bilimsel olarak tasarlanmış bir alfabe; çoğu kişi birkaç günde okumayı öğreniyor.'}</p>
+      <div class="bar" style="background:rgba(255,255,255,.6);margin-bottom:14px"><i style="width:${n / HL.length * 100}%;background:var(--pink)"></i></div>
+      ${next ? `<button class="btn btn-white" data-act="hOpen" data-id="${next.id}">${n ? 'Devam et' : 'Başla'}: ${next.t} →</button>` : `<button class="btn btn-white" data-act="add">Korece kelime ekle</button>`}</div>
+      <div class="mascot">${mascot(n >= 6 ? 3 : n >= 3 ? 2 : 1, n ? 'happy' : 'normal')}</div></div>
+    <div class="sec"><h2>Dersler</h2><span class="small muted">${n}/${HL.length}</span></div>
+    <div class="card" style="padding:6px 10px">${rows}</div>
+    <div class="sec"><h2>Hece atölyesi</h2><span class="small muted">kendi heceni kur</span></div>
+    <div class="card"><div class="hc-out"><div class="hc-big ko-text">${ch}</div><div><div class="hc-roman">${roman}</div>
+      <div class="small muted" style="line-height:1.45;margin:4px 0 10px">${HC_L[l]} + ${HC_V[v]}${T[0] ? ' + ' + T[0] : ''}<br>${vp}${T[0] ? ', alttaki ' + T[0] + ' "' + T[2] + '" okunur' : ''}.</div>
+      <button class="btn btn-sm btn-soft" data-act="hSpeak" data-t="${ch}">${ic.speaker.replace('<svg', '<svg class="spk"')} Dinle</button></div></div>
+      <div class="small muted hc-lbl">1 · Baştaki ünsüz</div><div class="hc-chips">${chips(HC_L, 'l', l)}</div>
+      <div class="small muted hc-lbl">2 · Ünlü</div><div class="hc-chips">${chips(HC_V, 'v', v)}</div>
+      <div class="small muted hc-lbl">3 · Alt ünsüz (isteğe bağlı)</div><div class="hc-chips">${chips(HC_T.map(x => x[0]), 't', t)}</div></div>
+    <div class="sec"><h2>Harf tablosu</h2><span class="small muted">dokun, dinle</span></div>
+    <div class="card">${table(['v1', 'v2', 'v3'], 'Ünlüler')}${table(['c1', 'c2', 'c3'], 'Ünsüzler')}</div>
+    <div class="tip src" style="margin-top:14px"><b>Klavye ipucu</b>Korece yazmak için cihazına "Korece (2-Set / Dubeolsik)" klavyesini ekle. Harfleri sırayla yazdığında heceler kendiliğinden birleşir: ㅎ ㅏ ㄴ → 한.</div>`;
+}
+
+/* ---- Ders akışı ---- */
+function hOpen(id) {
+  const L = HL.find(x => x.id === id); if (!L) return;
+  state.hl = { id, phase: 'learn', i: 0 }; go('hlesson');
+}
+function hPool(L) {
+  const same = HL.filter(x => x.type === L.type).flatMap(x => x.items);
+  return { cur: L.items, all: same };
+}
+function hOptions(L, item, field) {
+  const { cur, all } = hPool(L); const right = item[field]; const seen = new Set([right]); const opts = [right];
+  for (const src of [hShuffle(cur), hShuffle(all)]) for (const x of src) { if (opts.length >= 4) break; const v = x[field]; if (!seen.has(v)) { seen.add(v); opts.push(v); } }
+  return hShuffle(opts);
+}
+function hBuildQuiz(L) {
+  const aud = hKoVoice(); const types = L.type === 'jamo' ? ['g2r', aud ? 'aud' : 'r2g', 'r2g'] : L.type === 'syl' ? ['build', 'g2r', 'r2g'] : ['g2r', 'g2m'];
+  const qs = [];
+  hShuffle(L.items).forEach((it, k) => qs.push({ it, type: types[k % types.length] }));
+  const target = Math.min(12, Math.max(8, L.items.length + 3));
+  for (const it of hShuffle(L.items)) { if (qs.length >= target) break; const used = qs.filter(q => q.it === it).map(q => q.type); const t = types.find(t => !used.includes(t)); if (t) qs.push({ it, type: t }); }
+  const out = hShuffle(qs).map(q => {
+    const field = q.type === 'g2r' ? 'r' : q.type === 'g2m' ? 'm' : 'g';
+    return { ...q, field, opts: hOptions(L, q.it, field) };
+  });
+  return out;
+}
+function hStartQuiz() {
+  const L = HL.find(x => x.id === state.hl.id);
+  const qs = hBuildQuiz(L);
+  state.hl = { id: L.id, phase: 'quiz', qs, qi: 0, total: qs.length, correct: 0, picked: null };
+  render(); hAutoSpeak();
+}
+function hAutoSpeak() { const H = state.hl; if (H && H.phase === 'quiz' && H.picked === null) { const q = H.qs[H.qi]; if (q && q.type === 'aud') setTimeout(() => speakKo(hSay(q.it)), 250); } }
+function hAnswer(i) {
+  const H = state.hl; if (!H || H.phase !== 'quiz' || H.picked !== null) return;
+  const q = H.qs[H.qi]; H.picked = i; const ok = q.opts[i] === q.it[q.field];
+  if (ok && !q.retry) H.correct++;
+  if (!ok && !q.retry) H.qs.push({ ...q, retry: true, opts: hShuffle(q.opts) });
+  render();
+  if (ok) speakKo(hSay(q.it));
+}
+async function hContinue() {
+  const H = state.hl; if (!H || H.picked === null) return;
+  H.qi++; H.picked = null;
+  if (H.qi >= H.qs.length) {
+    const pct = Math.round(H.correct / H.total * 100);
+    const sc = { ...hScores() }; const prev = sc[H.id] || 0; sc[H.id] = Math.max(prev, pct);
+    state.settings.hangul = sc; state.hl = { id: H.id, phase: 'done', pct, prev };
+    render(); window.scrollTo({ top: 0 }); await saveSettings(); return;
+  }
+  render(); hAutoSpeak();
+}
+async function hAddWords() {
+  const L = HL.find(x => x.id === 'w1'); let n = 0; const now = Date.now();
+  for (const it of L.items) {
+    if ([...state.entries.values()].some(e => e.lang === 'ko' && e.word === it.g)) continue;
+    await saveEntry({ id: uid(), lang: 'ko', word: it.g, meaning: it.m, pos: '', level: 'A1', example: '', exampleTr: '', mnemonic: '', source: 'Hangul dersleri', tags: ['hangul'], extra: { roman: it.r }, created: now + n }, true, true); n++;
+  }
+  scheduleBackup(); toast(n ? `${n} Korece kelime eklendi 🌱` : 'Bu kelimeler zaten listende'); render();
+}
+
+function vHLesson() {
+  const H = state.hl; const L = HL.find(x => x.id === H.id); const li = HL.indexOf(L);
+  const exit = `<button class="iconbtn" data-act="go" data-view="hangul" aria-label="Çık">${ic.back}</button>`;
+  if (H.phase === 'learn') {
+    const it = L.items[H.i]; const last = H.i === L.items.length - 1;
+    return `<div class="topbar">${exit}<div class="progress"><i style="width:${(H.i + 1) / L.items.length * 100}%"></i></div><span class="small muted">${H.i + 1}/${L.items.length}</span></div>
+      ${H.i === 0 ? `<div class="tip src" style="margin-bottom:14px"><b>Ders ${li + 1} · ${L.t}</b>${L.d}</div>` : ''}
+      <div class="card flash pop" style="min-height:300px"><div class="flash-top"><span class="badge ko">${L.e} ${L.t}</span><span class="small muted">öğren</span></div>
+        <div class="hglyph ko-text ${L.type === 'word' ? 'w' : ''}">${it.g}</div>
+        <div class="hg-roman">${esc(it.r)}</div>
+        ${it.p ? `<div class="hg-parts ko-text">${it.p.split(' + ').map(x => `<span>${x}</span>`).join('<i>+</i>')}<i>=</i><span class="on">${it.g}</span></div>` : ''}
+        ${it.m ? `<div class="meaning">${esc(it.m)}</div>` : ''}
+        <button class="btn btn-sm btn-soft" data-act="hSpeak" data-t="${esc(hSay(it))}">${ic.speaker.replace('<svg', '<svg class="spk"')} Dinle${it.s && it.s !== it.g ? ` <span class="ko-text">(${it.s})</span>` : ''}</button>
+        ${it.h ? `<div class="tip" style="margin-top:6px">${esc(it.h)}</div>` : ''}</div>
+      <div class="row-flex" style="margin-top:16px">${H.i > 0 ? `<button class="btn btn-ghost" data-act="hPrev">← Geri</button>` : ''}
+        <button class="btn btn-pink" style="flex:1" data-act="${last ? 'hQuiz' : 'hNext'}">${last ? 'Alıştırmaya geç ✏️' : 'İleri →'}</button></div>`;
+  }
+  if (H.phase === 'quiz') {
+    const q = H.qs[H.qi]; const it = q.it; const answered = H.picked !== null; const right = it[q.field];
+    const ok = answered && q.opts[H.picked] === right;
+    let prompt;
+    if (q.type === 'g2r') prompt = `<div class="small muted">Bu nasıl okunur?</div><div class="hglyph ko-text ${L.type === 'word' ? 'w' : ''}">${it.g}</div>`;
+    else if (q.type === 'g2m') prompt = `<div class="small muted">Bu kelime ne demek?</div><div class="hglyph ko-text w">${it.g}</div>`;
+    else if (q.type === 'r2g') prompt = `<div class="small muted">Hangisi bu sesi yazar?</div><div class="hglyph lat">${esc(it.r)}</div>`;
+    else if (q.type === 'build') prompt = `<div class="small muted">Birleştir, hangi hece olur?</div><div class="hg-parts ko-text big">${it.p.split(' + ').map(x => `<span>${x}</span>`).join('<i>+</i>')}<i>=</i><span class="q">?</span></div>`;
+    else prompt = `<div class="small muted">Dinle ve doğru harfi seç</div><button class="hg-listen" data-act="hSpeak" data-t="${esc(hSay(it))}">${ic.speaker}</button>`;
+    const isKoOpt = q.field === 'g';
+    const opts = q.opts.map((o, i) => {
+      let cls = ''; if (answered) { if (o === right) cls = 'right'; else if (i === H.picked) cls = 'wrong'; else cls = 'dim'; }
+      return `<button class="hg-opt ${isKoOpt ? 'ko-text ko' : ''} ${cls}" data-act="hAns" data-i="${i}" ${answered ? 'disabled' : ''}><small>${i + 1}</small>${esc(o)}</button>`;
+    }).join('');
+    const fb = answered ? `<div class="res ${ok ? 'correct' : 'wrong'}" style="margin-top:14px">${ok ? 'Doğru! 🌸' : 'Bir dahaki sefere!'} <span class="ko-text" style="font-weight:700">${it.g}</span> = ${esc(it.r)}${it.m ? ' · ' + esc(it.m) : ''}${!ok && it.h ? `<div style="font-weight:500;margin-top:4px">${esc(it.h)}</div>` : ''}${!ok ? '<div style="font-weight:500;margin-top:4px;opacity:.8">Bu soru sonra tekrar gelecek.</div>' : ''}</div>
+      <button class="btn btn-pink btn-block" style="margin-top:12px" data-act="hCont">Devam <span class="kbd">Enter</span></button>` : '';
+    return `<div class="topbar">${exit}<div class="progress"><i style="width:${H.qi / H.qs.length * 100}%"></i></div><span class="small muted">${Math.min(H.qi + 1, H.qs.length)}/${H.qs.length}</span></div>
+      <div class="card flash pop" style="min-height:220px;justify-content:center">${q.retry ? '<span class="badge ko">tekrar</span>' : ''}${prompt}</div>
+      <div class="hg-opts">${opts}</div>${fb}`;
+  }
+  const pct = H.pct, pass = pct >= 70; const next = HL[li + 1];
+  return `<div class="topbar">${exit}<h1 style="font-size:24px">${L.e} ${L.t}</h1></div>
+    <div class="card flash pop" style="justify-content:center;min-height:320px"><div style="width:130px">${mascot(pass ? 3 : 1, pass ? 'happy' : 'normal')}</div>
+      <div class="hg-score">%${pct}</div>
+      <div class="serif" style="font-size:22px">${pct === 100 ? 'Kusursuz! 🌟' : pass ? 'Ders tamamlandı! 🎉' : 'Biraz daha pratik 🌱'}</div>
+      <p class="small muted" style="margin:0;line-height:1.5">${pass ? (H.prev && H.prev >= pct ? `En iyi skorun: %${H.prev}` : 'İlk denemede doğru bildiklerin sayıldı.') : 'Dersi tamamlamak için %70 gerekiyor. Harflere bir kez daha göz atıp tekrar dene.'}</p></div>
+    <div class="stack" style="margin-top:16px">
+      ${L.id === 'w1' && pass ? `<button class="btn btn-pink btn-block" data-act="hAddWords">Bu ${L.items.length} kelimeyi Korece listeme ekle 🌱</button>` : ''}
+      ${pass && next ? `<button class="btn btn-pink btn-block" data-act="hOpen" data-id="${next.id}">Sıradaki: ${next.e} ${next.t} →</button>` : ''}
+      <button class="btn btn-ghost btn-block" data-act="hOpen" data-id="${L.id}">${pass ? 'Dersi tekrar et' : 'Dersi tekrar et ↺'}</button>
+      <button class="btn btn-ghost btn-block" data-act="go" data-view="hangul">Hangul sayfasına dön</button></div>`;
+}
+
+/* ================== İzle & dinle ================== */
+const ytq = q => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
+const VCAT = { kids: ['🧸', 'Çizgi film & çocuk'], series: ['🎬', 'Dizi & eğlence'], lesson: ['👩‍🏫', 'Ders kanalları'], song: ['🎵', 'Şarkılar'], news: ['📰', 'Kolay haberler'], docu: ['🔭', 'Belgesel & bilgi'] };
+const VID_TIPS = {
+  en: 'Ses İngilizce, altyazı da <strong>İngilizce</strong> olsun (YouTube: ⚙ → Altyazılar). Aynı bölümü 2–3 kez izle; ilkinde genel anlamı, sonra kelimeleri yakala. Yeni kelimeleri + ile hemen ekle.',
+  de: 'Ses Almanca, altyazı da <strong>Almanca</strong> olsun. Türkçesini bildiğin çizgi filmler (SüngerBob, Peppa) ideal: konuyu bildiğin için çok daha fazlasını anlarsın.',
+  ko: 'Hangul\'u okuyabiliyorsan altyazıyı <strong>Korece</strong> aç, okuma pratiği olur. Şarkı sözü videoları (Hangul + okunuş) Hangul\'u hızlandırmanın en eğlenceli yolu.',
+};
+const VIDS = {
+  en: [
+    { c: 'kids', lv: ['A1'], em: '🐷', t: 'Peppa Pig', d: 'Kısa, yavaş ve net İngiliz İngilizcesi. Aile, okul, hava gibi temel kelimeler sürekli tekrar ediyor.', u: ytq('Peppa Pig Official Channel full episodes'), k: 'Resmi kanal' },
+    { c: 'kids', lv: ['A1', 'A2'], em: '🐶', t: 'Bluey', d: 'Avustralyalı köpek ailesinin günlük maceraları. Ev ve oyun kelimeleri; bölümler 7 dakika.', u: ytq('Bluey Official Channel full episodes'), k: 'Resmi kanal' },
+    { c: 'kids', lv: ['A1'], em: '🍪', t: 'Sesame Street', d: 'Harfler, sayılar, renkler; Cookie Monster ile eğlenceli tekrar.', u: ytq('Sesame Street full episodes'), k: 'Klasik' },
+    { c: 'series', lv: ['A2', 'B1'], em: '🏠', t: 'Extr@ English', d: 'Öğrenciler için çekilmiş komik bir sitcom. Ev arkadaşları, alışveriş, aşk; çok anlaşılır.', u: ytq('Extr@ English episode 1'), k: 'Sitcom' },
+    { c: 'series', lv: ['B1', 'B2'], em: '☕', t: 'Friends', d: 'Gündelik konuşma kalıpları ve espriler. Kısa sahne derlemeleriyle başla.', u: ytq('Friends best scenes'), k: 'Sahneler' },
+    { c: 'series', lv: ['B1', 'B2'], em: '👨‍👩‍👧', t: 'Modern Family', d: 'Doğal, hızlı aile konuşmaları. Altyazıyla izlemek için ideal.', u: ytq('Modern Family best scenes'), k: 'Sahneler' },
+    { c: 'lesson', lv: ['A2', 'B1', 'B2'], em: '🇬🇧', t: 'BBC Learning English', d: 'Kısa dersler: kelime, telaffuz, gramer ve günlük ifadeler. Her seviyeye seri var.', u: ytq('BBC Learning English'), k: 'BBC' },
+    { c: 'lesson', lv: ['A2', 'B1'], em: '🙋‍♀️', t: 'English with Lucy', d: 'Net İngiliz telaffuzu, kelime ve gramer dersleri.', u: ytq('English with Lucy'), k: 'Ders' },
+    { c: 'lesson', lv: ['A2', 'B1'], em: '🗣️', t: 'Easy English', d: 'Sokakta gerçek insanlarla röportajlar; çift altyazılı (İngilizce + açıklama).', u: ytq('Easy English street interviews'), k: 'Easy Languages' },
+    { c: 'lesson', lv: ['B1', 'B2'], em: '👄', t: 'Rachel\'s English', d: 'Amerikan İngilizcesi telaffuzu: bağlantılı konuşma, vurgu, ritim.', u: ytq("Rachel's English pronunciation"), k: 'Telaffuz' },
+    { c: 'song', lv: ['A1'], em: '🎶', t: 'Super Simple Songs', d: 'Basit, tekrar eden çocuk şarkıları. Temel kelimeler için eğlenceli.', u: ytq('Super Simple Songs'), k: 'Çocuk şarkıları' },
+    { c: 'song', lv: ['A2', 'B1', 'B2'], em: '🎤', t: 'Şarkı sözlü pop', d: 'Sevdiğin şarkıları sözleriyle izle; bilmediğin kelimeleri ekle.', u: ytq('pop songs lyrics'), k: 'Lyrics' },
+    { c: 'news', lv: ['A1', 'A2', 'B1'], em: '🪜', t: 'News in Levels', d: 'Aynı haber üç seviyede anlatılıyor. Kendi seviyenden başla, bir üstünü dene.', u: ytq('News in Levels'), k: 'Seviyeli haber' },
+    { c: 'news', lv: ['A2', 'B1'], em: '📻', t: 'VOA Learning English', d: 'Yavaş okunan haberler ve basit kelimeler.', u: ytq('VOA Learning English'), k: 'VOA' },
+    { c: 'news', lv: ['B1', 'B2'], em: '🗞️', t: 'BBC News Review', d: 'Haber başlıklarındaki kelimeleri açıklayan kısa program.', u: ytq('BBC Learning English News Review'), k: 'BBC' },
+    { c: 'docu', lv: ['B1', 'B2', 'C1'], em: '💡', t: 'TED-Ed', d: 'Kısa animasyonlu dersler; akademik kelimeler için harika.', u: ytq('TED-Ed'), k: 'Eğitim' },
+    { c: 'docu', lv: ['B2', 'C1'], em: '🪐', t: 'Kurzgesagt – In a Nutshell', d: 'Bilim ve felsefe animasyonları; zengin, akademik İngilizce.', u: ytq('Kurzgesagt In a Nutshell'), k: 'Bilim' },
+    { c: 'docu', lv: ['B2', 'C1'], em: '🌍', t: 'National Geographic', d: 'Doğa ve bilim belgeselleri; anlatım net ve tempolu.', u: ytq('National Geographic documentary'), k: 'Belgesel' },
+  ],
+  de: [],
+  ko: [
+    { c: 'kids', lv: ['A1'], em: '🐧', t: 'Pororo (뽀로로)', d: 'Kore\'nin en sevilen çizgi filmi. Kısa, basit ve tekrar eden cümleler.', u: ytq('뽀로로 Pororo 한국어'), k: 'Çizgi film' },
+    { c: 'kids', lv: ['A1'], em: '🚌', t: 'Tayo (타요)', d: 'Küçük otobüs Tayo ve arkadaşları. Günlük kelimeler, yavaş konuşma.', u: ytq('타요 꼬마버스 한국어'), k: 'Çizgi film' },
+    { c: 'song', lv: ['A1'], em: '🦈', t: 'Pinkfong (핑크퐁) Korece', d: 'Çocuk şarkıları; sayılar, hayvanlar, renkler. Hangul altyazılı olanları seç.', u: ytq('핑크퐁 동요'), k: 'Çocuk şarkıları' },
+    { c: 'song', lv: ['A1', 'A2', 'B1'], em: '🎤', t: 'K-pop sözleri (Han/Rom)', d: 'Hangul, okunuş ve çeviri yan yana. Hangul okuma hızını artırmanın en eğlenceli yolu.', u: ytq('kpop lyrics han rom eng'), k: 'Okuma pratiği' },
+    { c: 'lesson', lv: ['A1', 'A2', 'B1'], em: '🗨️', t: 'Talk To Me In Korean', d: 'Sıfırdan seviyeli dersler: gramer, günlük ifadeler, telaffuz.', u: ytq('Talk To Me In Korean'), k: 'TTMIK' },
+    { c: 'lesson', lv: ['A1', 'A2'], em: '🙋‍♀️', t: 'Go! Billy Korean', d: 'Gramer noktalarını sade ve sistemli anlatıyor; başlangıç için çok iyi.', u: ytq('Go Billy Korean'), k: 'Ders' },
+    { c: 'lesson', lv: ['A1', 'A2'], em: '📚', t: 'KoreanClass101', d: 'Hangul, temel kelime ve kalıplar için kısa videolar.', u: ytq('KoreanClass101 hangul'), k: 'Ders' },
+    { c: 'lesson', lv: ['A2', 'B1'], em: '👩', t: 'Korean Unnie', d: 'Günlük konuşma Korecesi, kültür ve doğal ifadeler.', u: ytq('Korean Unnie'), k: 'Ders' },
+    { c: 'lesson', lv: ['A2', 'B1'], em: '🗣️', t: 'Easy Korean', d: 'Seul sokaklarında röportajlar; Hangul + okunuş + İngilizce altyazı.', u: ytq('Easy Korean street interviews'), k: 'Easy Languages' },
+    { c: 'lesson', lv: ['A1', 'A2'], em: '🇹🇷', t: 'Türkçe anlatımlı Korece', d: 'Türkçe anlatan kanallar ve ders listeleri (YouTube araması).', u: ytq('Korece dersleri Türkçe anlatım'), k: 'Türkçe' },
+    { c: 'series', lv: ['B1', 'B2'], em: '🏃', t: 'Running Man (런닝맨)', d: 'Eğlence programı. Hızlı ama ekrandaki yazılar okuma pratiği için harika.', u: ytq('런닝맨 Running Man'), k: 'Eğlence' },
+    { c: 'series', lv: ['B1', 'B2'], em: '🎬', t: 'K-drama sahneleri', d: 'Korece altyazılı kısa sahneler; tekrar edilen günlük kalıpları yakala.', u: ytq('드라마 명장면 한국어 자막'), k: 'K-drama' },
+    { c: 'news', lv: ['B2', 'C1'], em: '📺', t: 'KBS 뉴스', d: 'Kore\'nin kamu yayıncısının haberleri; resmi ve net Korece.', u: ytq('KBS 뉴스'), k: 'KBS' },
+    { c: 'docu', lv: ['B2', 'C1'], em: '🔭', t: 'EBS 다큐', d: 'Eğitim kanalı EBS\'in belgeselleri; anlatım yavaş ve düzgün.', u: ytq('EBS 다큐'), k: 'EBS' },
+  ],
+};
+VIDS.de = [
+  // çizgi film & çocuk
+  { c: 'kids', lv: ['A1'], em: '🐷', t: 'Peppa Wutz', d: 'Peppa Pig’in Almancası. Çok kısa, yavaş ve net cümleler; aile, okul, hava gibi A1 kelimeleri sürekli tekrar ediyor. Başlangıç için en iyisi.', u: ytq('Peppa Wutz Deutsch ganze Folgen'), k: 'Resmi kanal: Peppa Pig Deutsch' },
+  { c: 'kids', lv: ['A1'], em: '🐘', t: 'Die Sendung mit dem Elefanten', d: 'Okul öncesi çocuklar için WDR programı. Çok basit Almanca, şarkılar ve kısa hikâyeler.', u: ytq('Die Sendung mit dem Elefanten'), k: 'WDR' },
+  { c: 'kids', lv: ['A1'], em: '🍪', t: 'Sesamstraße', d: 'Susam Sokağı’nın Almancası. Harfler, sayılar, renkler; Krümelmonster ile eğlenceli tekrar.', u: ytq('Sesamstraße ganze Folge'), k: 'NDR' },
+  { c: 'kids', lv: ['A1', 'A2'], em: '🐶', t: 'Bluey', d: 'Avustralyalı köpek ailesinin günlük maceraları. Ev, oyun ve aile kelimeleri; bölümler 7 dakika.', u: ytq('Bluey Deutsch Offizieller Kanal'), k: 'Resmi kanal: Bluey – Deutsch' },
+  { c: 'kids', lv: ['A1', 'A2'], em: '🐾', t: 'PAW Patrol – Helfer auf vier Pfoten', d: 'Kurtarma köpekleri. Aynı kalıplar her bölümde tekrar ediyor (“Kein Job ist zu groß!”), bu yüzden kulak kolay alışıyor.', u: ytq('PAW Patrol Deutsch ganze Folge'), k: 'Nick Jr.' },
+  { c: 'kids', lv: ['A1', 'A2'], em: '🐘', t: 'Benjamin Blümchen', d: 'Konuşan fil Benjamin ve arkadaşları. Klasik Alman çocuk dizisi; anlaşılır ve yavaş.', u: ytq('Benjamin Blümchen ganze Folge'), k: 'Klasik' },
+  { c: 'kids', lv: ['A2'], em: '🧙‍♀️', t: 'Bibi Blocksberg', d: 'Küçük cadı Bibi. Günlük konuşma dili, biraz daha hızlı; A2’ye geçince ideal.', u: ytq('Bibi Blocksberg ganze Folge'), k: 'Klasik' },
+  { c: 'kids', lv: ['A2', 'B1'], em: '🧽', t: 'SpongeBob Schwammkopf', d: 'SüngerBob Almanca! Hızlı ve şakalı konuştukları için A2 sonu–B1 için uygun. Türkçesini izlediğin bölümleri seç: konuyu bildiğin için çok daha fazlasını anlarsın.', u: ytq('SpongeBob Schwammkopf Nickelodeon Deutschland'), k: 'Nickelodeon Deutschland' },
+  { c: 'kids', lv: ['A2', 'B1'], em: '🐭', t: 'Die Sendung mit der Maus', d: '1971’den beri yayında. “Sachgeschichten” bölümleri bir şeyin nasıl yapıldığını adım adım, net bir anlatımla gösteriyor.', u: ytq('DieMaus Sachgeschichte'), k: 'Resmi kanal: DieMaus (WDR)' },
+  { c: 'kids', lv: ['B1'], em: '🔍', t: 'Checker Tobi', d: 'Tobi her bölümde bir konuyu (itfaiye, uzay, çiftlik…) yerinde keşfediyor. Bol yeni kelime, net anlatım.', u: ytq('Checker Tobi ganze Folge'), k: 'KiKA / BR' },
+  // dizi gibi dersler
+  { c: 'series', lv: ['A1', 'A2', 'B1'], em: '🧑', t: 'Nicos Weg (DW)', d: 'Deutsche Welle’nin ücretsiz dizi gibi kursu. Nico’nun Almanya’daki hayatı; her bölümün alıştırmaları var.', u: 'https://learngerman.dw.com/de/nicos-weg/c-36519687', k: 'Deutsche Welle' },
+  { c: 'series', lv: ['A1', 'A2'], em: '🏠', t: 'Extr@ auf Deutsch', d: 'Öğrenciler için çekilmiş komik bir sitcom. Ev arkadaşları, aşk, alışveriş; çok anlaşılır.', u: ytq('Extra auf Deutsch Folge 1'), k: 'Sitcom' },
+  { c: 'series', lv: ['A2', 'B1'], em: '⏳', t: 'Harry – gefangen in der Zeit (DW)', d: 'Aynı günü tekrar tekrar yaşayan Harry. Macera dizisi formatında A2–B1 kursu.', u: ytq('Harry gefangen in der Zeit DW'), k: 'Deutsche Welle' },
+  { c: 'series', lv: ['B1'], em: '🍀', t: 'Jojo sucht das Glück (DW)', d: 'Brezilyalı Jojo’nun Köln’deki hayatı. Gerçek dizi gibi; B1 dinleme için çok iyi.', u: ytq('Jojo sucht das Glück DW'), k: 'Deutsche Welle' },
+  // ders kanalları
+  { c: 'lesson', lv: ['A1'], em: '🇹🇷', t: 'Almanca Kolay', d: 'Türkçe anlatımla Almanca dersleri. Gramer kafana takıldığında ideal.', u: ytq('Almanca Kolay Erhan Özdemir A1'), k: 'Türkçe anlatım' },
+  { c: 'lesson', lv: ['A1', 'A2'], em: '⚡', t: 'Learn German with Anja', d: 'Kısa, enerjik derslerle kelimeler, artikel ve günlük kalıplar.', u: ytq('Learn German with Anja A1'), k: 'Eğlenceli' },
+  { c: 'lesson', lv: ['A1', 'A2'], em: '🗺️', t: 'lingoni GERMAN', d: 'Durum odaklı (havalimanı, ofis…) sade dersler; dinleme ve kelime için birebir.', u: ytq('lingoni GERMAN A1'), k: 'Diyaloglar' },
+  { c: 'lesson', lv: ['A2'], em: '🎤', t: 'Super Easy German', d: 'Yavaş ve net konuşulan sokak röportajları, çift altyazı.', u: ytq('Super Easy German'), k: 'Gerçek Almanca' },
+  { c: 'lesson', lv: ['B1', 'B2'], em: '🎙️', t: 'Easy German', d: 'Almanya’da gerçek insanlarla röportajlar. Kulak dolgunluğu için en iyisi.', u: ytq('Easy German'), k: 'Dinleme' },
+  { c: 'lesson', lv: ['B1', 'B2'], em: '📝', t: 'Deutsch mit Marija', d: 'Goethe ve telc sınav stratejileri; tamamen Almanca.', u: ytq('Deutsch mit Marija B1'), k: 'Sınav' },
+  { c: 'lesson', lv: ['B2'], em: '💬', t: 'Deutsch mit Rieke', d: 'Deyimler ve eş anlamlı kelimeler arasındaki ince farklar.', u: ytq('Deutsch mit Rieke'), k: 'İleri kelime' },
+  { c: 'lesson', lv: ['B2'], em: '🌿', t: 'Deutsch mit Benjamin', d: 'Tamamen Almanca; gündelik dili gerçekten anlamaya yönelik.', u: ytq('Deutsch mit Benjamin'), k: 'Doğal dil' },
+  // şarkılar
+  { c: 'song', lv: ['A1'], em: '🧒', t: 'Kinderlieder zum Mitsingen', d: 'Altyazılı çocuk şarkıları: “Alle meine Entchen”, “Hänschen klein”, “Kopf, Schulter, Knie und Fuß”. Vücut, sayı ve renk kelimeleri.', u: ytq('Kinderlieder zum Mitsingen mit Text'), k: 'Sözlü' },
+  { c: 'song', lv: ['A1', 'A2'], em: '🐭', t: 'Mark Forster – Ich frag die Maus', d: 'Sendung mit der Maus’un 50. yılı için yazılan şarkı. Basit ve tekrar eden sözler.', u: ytq('Mark Forster Ich frag die Maus'), k: 'Pop' },
+  { c: 'song', lv: ['A2', 'B1'], em: '🎧', t: 'Deutsch lernen mit Musik', d: 'Sözleri ekranda olan Almanca pop şarkıları; birlikte söyle, telaffuzun gelişsin.', u: ytq('Deutsch lernen mit Musik Lyrics'), k: 'Sözlü' },
+  { c: 'song', lv: ['B1', 'B2'], em: '🎸', t: 'Almanca pop: Wincent Weiss, Clueso, AnnenMayKantereit', d: '“Lyrics” videolarını aç, sözleri takip et, bilmediğin kelimeleri Notlarım’a ekle.', u: ytq('Wincent Weiss Lyrics'), k: 'Pop' },
+  // kolay haberler
+  { c: 'news', lv: ['A2', 'B1'], em: '🧒', t: 'logo! Kindernachrichten', d: 'ZDF’nin çocuklar için haber programı. Güncel konular basit cümlelerle anlatılıyor.', u: ytq('logo! Kindernachrichten'), k: 'ZDF / KiKA' },
+  { c: 'news', lv: ['A2', 'B1'], em: '🗞️', t: 'nachrichtenleicht', d: 'Deutschlandfunk’un kolay dilde haftalık haberleri; metni ve sesi birlikte.', u: 'https://www.nachrichtenleicht.de/', k: 'Okuma + dinleme' },
+  { c: 'news', lv: ['B1'], em: '🐢', t: 'Langsam gesprochene Nachrichten (DW)', d: 'Günün haberleri yavaş okunuyor, metni de var.', u: ytq('DW Langsam gesprochene Nachrichten'), k: 'Deutsche Welle' },
+  { c: 'news', lv: ['B2'], em: '⏱️', t: 'tagesschau in 100 Sekunden', d: 'Gerçek haber dili, ama sadece 100 saniye. Her gün bir tane.', u: ytq('tagesschau in 100 Sekunden'), k: 'ARD' },
+  // belgesel & bilgi
+  { c: 'docu', lv: ['B2'], em: '🚀', t: 'Galileo', d: 'Bilim, yemek, teknoloji; hızlı ama görsellerle desteklenmiş anlatım.', u: ytq('Galileo ProSieben'), k: 'ProSieben' },
+  { c: 'docu', lv: ['B2', 'C1'], em: '🌍', t: 'Dinge Erklärt – Kurzgesagt', d: 'Bilim ve felsefe animasyonları; zengin, akademik Almanca.', u: ytq('Dinge Erklärt Kurzgesagt'), k: 'Akademik' },
+  { c: 'docu', lv: ['C1'], em: '🏛️', t: 'MrWissen2go', d: 'Güncel ve tarihi konularda ana dil hızında anlatım.', u: ytq('MrWissen2go'), k: 'Ana dil hızı' },
+  { c: 'docu', lv: ['C1'], em: '🦕', t: 'Terra X', d: 'ZDF’nin tarih ve doğa belgeselleri.', u: ytq('Terra X'), k: 'ZDF' },
+];
+state.watch = { lang: 'en', c: 'all', lv: 'all' };
+function vWatch() {
+  const W = state.watch; const all = VIDS[W.lang];
+  const list = all.filter(v => (W.c === 'all' || v.c === W.c) && (W.lv === 'all' || v.lv.includes(W.lv)));
+  const chip = (k, v, t, cur) => `<button class="w-chip ${cur === v ? 'on' : ''}" data-act="wset" data-k="${k}" data-v="${v}">${t}</button>`;
+  const cats = [...new Set(all.map(v => v.c))];
+  const card = v => `<a class="w-card" href="${v.u}" target="_blank" rel="noopener"><div class="row-flex" style="justify-content:space-between"><span class="em">${v.em}</span><span>${v.lv.map(l => `<span class="lvtag ${W.lv === l ? 'on' : ''}">${l}</span>`).join('')}</span></div>
+    <b class="${W.lang === 'ko' ? 'ko-text' : ''}">${esc(v.t)}</b><p>${esc(v.d)}</p><div class="w-foot"><span>${VCAT[v.c][0]} ${esc(v.k)}</span><span class="w-go">▶ İzle</span></div></a>`;
+  const total = Object.values(VIDS).reduce((a, l) => a + l.length, 0);
+  return `<div class="topbar"><button class="iconbtn" data-act="go" data-view="home">${ic.back}</button><h1 style="font-size:26px;flex:1">İzle & dinle</h1><span class="pill" style="background:#fff">🎬 ${total}</span></div>
+    <div class="seg" style="margin-bottom:14px">${Object.entries(LANGS).map(([k, L]) => `<button class="${W.lang === k ? 'on' : ''}" data-act="wset" data-k="lang" data-v="${k}">${L.name} · ${VIDS[k].length}</button>`).join('')}</div>
+    <div class="tip src"><b>💡 Nasıl izlemeli?</b>${VID_TIPS[W.lang]}</div>
+    <div class="w-chips">${chip('lv', 'all', 'Tüm seviyeler', W.lv)}${['A1', 'A2', 'B1', 'B2', 'C1'].map(l => chip('lv', l, l, W.lv)).join('')}</div>
+    <div class="w-chips">${chip('c', 'all', 'Tümü', W.c)}${cats.map(k => chip('c', k, VCAT[k][0] + ' ' + VCAT[k][1], W.c)).join('')}</div>
+    <div class="w-grid">${list.map(card).join('') || '<div class="card small muted" style="grid-column:1/-1;text-align:center">Bu filtrede video yok. Başka bir seviye dene.</div>'}</div>
+    <p class="small muted" style="text-align:center;margin-top:14px;line-height:1.5">Bağlantılar YouTube aramasını açar; tek bir video silinse bile bağlantı bozulmaz.</p>`;
+}
+
+/* ================== Günlük hedef ================== */
+const todayCount = () => { const s = startOfDay(); let n = 0; for (const l of state.logs) if (l.ts >= s) n++; return n; };
+function goalDays() {
+  const g = state.settings.dailyGoal || 20; const c = {}; state.logs.forEach(l => { const k = dayKey(l.ts); c[k] = (c[k] || 0) + 1; });
+  return Object.values(c).filter(n => n >= g).length;
+}
+function bestStreak() {
+  const days = [...studiedDays()].sort(); let best = 0, cur = 0, prev = null;
+  for (const k of days) { const t = new Date(k + 'T12:00:00').getTime(); cur = prev !== null && Math.round((t - prev) / DAY) === 1 ? cur + 1 : 1; best = Math.max(best, cur); prev = t; }
+  return best;
+}
+function goalCard() {
+  const g = state.settings.dailyGoal || 20, n = todayCount(), p = Math.min(1, n / g), done = n >= g;
+  const R = 26, C = 2 * Math.PI * R;
+  return `<div class="card goal ${done ? 'done' : ''}"><svg viewBox="0 0 64 64" class="ring"><circle cx="32" cy="32" r="${R}" class="bg"/><circle cx="32" cy="32" r="${R}" class="fg" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - p)}"/></svg>
+    <div class="ring-n">${done ? '✓' : Math.round(p * 100) + '%'}</div>
+    <div style="flex:1;min-width:0"><b>${done ? 'Günlük hedef tamam! 🎉' : 'Günlük hedefin'}</b><div class="small muted">${n} / ${g} tekrar${done ? ' · harika gidiyorsun' : ` · ${g - n} kaldı`}</div></div>
+    <span class="pill" title="En uzun seri">🏆 ${bestStreak()} gün</span></div>`;
+}
+
+/* ================== Rozetler ================== */
+const masteredCount = () => langStats('all').master;
+const BADGES = [
+  { id: 'w1', em: '🌱', t: 'İlk tohum', d: 'İlk kelimeni ekledin', v: () => state.entries.size, n: 1 },
+  { id: 'w50', em: '🌿', t: '50 kelime', d: 'Bahçende 50 kelime var', v: () => state.entries.size, n: 50 },
+  { id: 'w250', em: '🌳', t: '250 kelime', d: 'Bahçende 250 kelime var', v: () => state.entries.size, n: 250 },
+  { id: 'm10', em: '🌸', t: 'İlk çiçekler', d: '10 kelimede ustalaştın', v: masteredCount, n: 10 },
+  { id: 'm100', em: '🌷', t: 'Çiçek bahçesi', d: '100 kelimede ustalaştın', v: masteredCount, n: 100 },
+  { id: 'r100', em: '✨', t: '100 tekrar', d: 'Toplam 100 kart çalıştın', v: () => state.logs.length, n: 100 },
+  { id: 'r1000', em: '💫', t: '1000 tekrar', d: 'Toplam 1000 kart çalıştın', v: () => state.logs.length, n: 1000 },
+  { id: 's3', em: '🔥', t: '3 günlük seri', d: 'Üç gün üst üste çalıştın', v: bestStreak, n: 3 },
+  { id: 's7', em: '🗓️', t: '1 hafta seri', d: '7 gün kesintisiz', v: bestStreak, n: 7 },
+  { id: 's30', em: '🏆', t: '1 ay seri', d: '30 gün kesintisiz', v: bestStreak, n: 30 },
+  { id: 'g1', em: '🎯', t: 'Hedef tamam', d: 'Günlük hedefine ilk kez ulaştın', v: goalDays, n: 1 },
+  { id: 'g7', em: '🏹', t: 'Hedef avcısı', d: '7 gün hedefini tamamladın', v: goalDays, n: 7 },
+  { id: 'poly', em: '🌍', t: 'Üç dilli', d: 'İngilizce, Almanca ve Korece kelimen var', v: () => ['en', 'de', 'ko'].filter(l => langStats(l).total > 0).length, n: 3 },
+  { id: 'h1', em: '🇰🇷', t: 'Hangul\'a merhaba', d: 'İlk Hangul dersini bitirdin', v: () => HL.filter(l => hDone(l.id)).length, n: 1 },
+  { id: 'h9', em: '한', t: 'Hangul okuru', d: 'Tüm Hangul derslerini bitirdin', v: () => HL.filter(l => hDone(l.id)).length, n: HL.length },
+  { id: 'g_match', em: '🧩', t: 'Eşleştirici', d: 'Bir eşleştirme oyununu bitirdin', v: () => (state.settings.matchGames || 0), n: 1 },
+  { id: 'g_fast', em: '⚡', t: 'Şimşek', d: 'Eşleştirmeyi 20 saniyenin altında hatasız bitirdin', v: () => state.settings.matchFast ? 1 : 0, n: 1 },
+];
+async function checkBadges() {
+  const got = state.settings.badges || {}; const fresh = [];
+  for (const b of BADGES) if (!got[b.id] && b.v() >= b.n) { got[b.id] = Date.now(); fresh.push(b); }
+  if (fresh.length) { state.settings.badges = got; await saveSettings(); toast(`Yeni rozet: ${fresh[0].em} ${fresh[0].t}${fresh.length > 1 ? ` (+${fresh.length - 1})` : ''}`); if (['home', 'rewards'].includes(state.view)) render(); }
+}
+function vRewards() {
+  const got = state.settings.badges || {}; const n = BADGES.filter(b => got[b.id]).length;
+  const cards = BADGES.map(b => { const on = !!got[b.id]; const v = Math.min(b.v(), b.n);
+    return `<div class="badge-card ${on ? 'on' : ''}"><div class="b-em ${b.id === 'h9' ? 'ko-text' : ''}">${b.em}</div><b>${b.t}</b><div class="small muted">${b.d}</div>
+      ${on ? `<div class="small" style="color:var(--mint);font-weight:700;margin-top:6px">✓ ${new Date(got[b.id]).toLocaleDateString('tr-TR')}</div>` : `<div class="bar" style="margin-top:8px"><i style="width:${v / b.n * 100}%;background:var(--pink-2)"></i></div><div class="small muted" style="margin-top:4px">${v} / ${b.n}</div>`}</div>`; }).join('');
+  return `<div class="topbar"><button class="iconbtn" data-act="go" data-view="home">${ic.back}</button><h1 style="font-size:26px;flex:1">Ödüllerim</h1><span class="pill" style="background:#fff">🏅 ${n}/${BADGES.length}</span></div>
+    <div class="card goal-sum"><div><div class="big serif">${bestStreak()}</div><div class="small muted">en uzun seri</div></div><div><div class="big serif">${goalDays()}</div><div class="small muted">hedef günü</div></div><div><div class="big serif">${state.logs.length}</div><div class="small muted">toplam tekrar</div></div></div>
+    <div class="badge-grid">${cards}</div>`;
+}
+
+/* ================== Eşleştirme oyunu ================== */
+state.match = null; state.matchLang = 'all';
+const shortMeaning = m => { const p = String(m || '').split(/[,;]/).map(s => s.trim()).filter(Boolean).slice(0, 2).join(', '); return p.length > 30 ? p.slice(0, 29) + '…' : p; };
+function matchPool(lang) { return [...state.entries.values()].filter(e => (lang === 'all' || e.lang === lang) && e.word && e.meaning); }
+function startMatch(lang) {
+  state.matchLang = lang; const pool = matchPool(lang);
+  if (pool.length < 4) { state.match = { empty: true }; go('match'); return; }
+  const seen = new Set(); const pick = [];
+  for (const e of hShuffle(pool)) { const m = shortMeaning(e.meaning).toLowerCase(); if (seen.has(m) || seen.has('w:' + e.word)) continue; seen.add(m); seen.add('w:' + e.word); pick.push(e); if (pick.length === 6) break; }
+  state.match = { ids: pick.map(e => e.id), left: hShuffle(pick.map(e => e.id)), right: hShuffle(pick.map(e => e.id)), sel: null, done: new Set(), bad: null, miss: 0, start: Date.now(), end: null };
+  go('match');
+}
+function matchTap(side, id) {
+  const M = state.match; if (!M || M.end || M.done.has(id)) return;
+  if (!M.sel || M.sel.side === side) { M.sel = { side, id }; M.bad = null; render(); return; }
+  if (M.sel.id === id) {
+    M.done.add(id); M.sel = null; M.bad = null; const e = state.entries.get(id); if (e && state.settings.matchSpeak !== false) speakEntry(e);
+    if (M.done.size === M.ids.length) { M.end = Date.now(); matchFinish(); }
+  } else { M.miss++; M.bad = { a: M.sel, b: { side, id } }; M.sel = null; setTimeout(() => { if (state.match === M) { M.bad = null; render(); } }, 650); }
+  render();
+}
+async function matchFinish() {
+  const M = state.match; const sec = (M.end - M.start) / 1000; const s = state.settings;
+  s.matchGames = (s.matchGames || 0) + 1; s.matchBest = s.matchBest || {};
+  const key = state.matchLang; M.prevBest = s.matchBest[key];
+  if (!M.miss && (!s.matchBest[key] || sec < s.matchBest[key])) s.matchBest[key] = Math.round(sec * 10) / 10;
+  if (!M.miss && sec < 20) s.matchFast = true;
+  await saveSettings(); await checkBadges(); render();
+}
+function vMatch() {
+  const M = state.match; const tabs = `<div class="seg" style="margin-bottom:14px">${[['all', 'Hepsi'], ...Object.entries(LANGS).map(([k, L]) => [k, L.short])].map(([k, t]) => `<button class="${state.matchLang === k ? 'on' : ''}" data-act="mStart" data-lang="${k}">${t}</button>`).join('')}</div>`;
+  const top = `<div class="topbar"><button class="iconbtn" data-act="go" data-view="home">${ic.back}</button><h1 style="font-size:26px;flex:1">Eşleştir</h1>${M && !M.empty ? `<span class="pill" style="background:#fff">❌ ${M.miss}</span>` : ''}</div>`;
+  if (!M || M.empty) return top + tabs + `<div class="card" style="text-align:center;padding:28px 18px"><div style="width:110px;margin:0 auto">${mascot(1)}</div><h2 style="margin:8px 0">Biraz daha kelime lazım</h2><p class="small muted" style="line-height:1.5">Bu dilde en az 4 kelimen olmalı. Kelime ekleyebilir ya da örneklerle deneyebilirsin.</p><div class="row-flex" style="justify-content:center;flex-wrap:wrap"><button class="btn btn-pink" data-act="add">Kelime ekle</button><button class="btn btn-ghost" data-act="samples">Örnekler</button></div></div>`;
+  const e = id => state.entries.get(id);
+  const cls = (side, id) => M.done.has(id) ? 'ok' : (M.sel && M.sel.side === side && M.sel.id === id) ? 'sel' : (M.bad && ((M.bad.a.side === side && M.bad.a.id === id) || (M.bad.b.side === side && M.bad.b.id === id))) ? 'bad' : '';
+  if (M.end) {
+    const sec = ((M.end - M.start) / 1000).toFixed(1); const best = state.settings.matchBest?.[state.matchLang];
+    return top + tabs + `<div class="card flash pop" style="justify-content:center;min-height:280px"><div style="width:120px">${mascot(3, 'happy')}</div><div class="hg-score">${sec} sn</div>
+      <div class="serif" style="font-size:21px">${M.miss ? `${M.miss} hata ile bitirdin` : 'Hatasız! 🌟'}</div>
+      <p class="small muted" style="margin:0">${best ? `En iyi hatasız süren: ${best} sn` : 'Hatasız bitirince en iyi süren kaydedilir.'}</p></div>
+      <div class="stack" style="margin-top:16px"><button class="btn btn-pink btn-block" data-act="mStart" data-lang="${state.matchLang}">Tekrar oyna ↺</button><button class="btn btn-ghost btn-block" data-act="go" data-view="home">Ana sayfa</button></div>`;
+  }
+  return top + tabs + `<p class="small muted" style="margin:0 0 12px;text-align:center">Kelimeyi ve anlamını eşleştir. Süre işliyor ⏱️</p>
+    <div class="m-grid"><div class="m-col">${M.left.map(id => `<button class="m-tile ${e(id).lang === 'ko' ? 'ko-text' : ''} ${cls('l', id)}" data-act="mTap" data-s="l" data-id="${id}" ${M.done.has(id) ? 'disabled' : ''}><span class="badge ${e(id).lang}">${LANGS[e(id).lang].short}</span>${esc(plainWord(e(id)))}</button>`).join('')}</div>
+    <div class="m-col">${M.right.map(id => `<button class="m-tile mean ${cls('r', id)}" data-act="mTap" data-s="r" data-id="${id}" ${M.done.has(id) ? 'disabled' : ''}>${esc(shortMeaning(e(id).meaning))}</button>`).join('')}</div></div>`;
+}
+
+/* ================== Keşfet (ana sayfa) ================== */
+function exploreHtml() {
+  const hn = HL.filter(l => hDone(l.id)).length; const bn = BADGES.filter(b => (state.settings.badges || {})[b.id]).length;
+  const best = state.settings.matchBest?.all; const vids = Object.values(VIDS).reduce((a, l) => a + l.length, 0);
+  const tile = (act, view, em, t, sub, extra = '') => `<button class="x-tile" data-act="${act}" ${view ? `data-view="${view}"` : ''} ${extra}><span class="x-em">${em}</span><b>${t}</b><span class="small muted">${sub}</span></button>`;
+  return `<div class="sec"><h2>Keşfet</h2></div><div class="x-grid">
+    ${tile('go', 'hangul', '<span class="ko-text" style="font-weight:700;color:var(--pink)">한글</span>', 'Hangul dersleri', hn ? `${hn}/${HL.length} ders tamam` : 'Sıfırdan Korece okuma')}
+    ${tile('go', 'watch', '🎬', 'İzle & dinle', `${vids} video önerisi`)}
+    ${tile('mStart', '', '🧩', 'Eşleştir', best ? `En iyi: ${best} sn` : 'Zamana karşı mini oyun', 'data-lang="all"')}
+    ${tile('go', 'rewards', '🏅', 'Ödüllerim', `${bn}/${BADGES.length} rozet`)}</div>`;
+}
+
 /* ================== Olaylar ================== */
 document.addEventListener('click', async ev => {
   const b = ev.target.closest('[data-act]'); if (!b) return; const d = b.dataset;
@@ -1154,6 +1747,18 @@ document.addEventListener('click', async ev => {
     case 'more': state.filter.limit += 200; $('#wordList').innerHTML = listHtml(); break;
     case 'oxAdd': b.disabled = true; await addOxford(d.l); break;
     case 'oxRemove': await removeOxford(d.l); break;
+    case 'hOpen': hOpen(d.id); break;
+    case 'hNext': state.hl.i++; render(); break;
+    case 'hPrev': state.hl.i--; render(); break;
+    case 'hQuiz': hStartQuiz(); break;
+    case 'hAns': hAnswer(+d.i); break;
+    case 'hCont': hContinue(); break;
+    case 'hSpeak': speakKo(d.t); break;
+    case 'hComp': state.hc[d.k] = +d.i; render(); speakKo(String.fromCharCode(0xAC00 + (state.hc.l * 21 + state.hc.v) * 28 + HC_T[state.hc.t][1])); break;
+    case 'hAddWords': b.disabled = true; await hAddWords(); break;
+    case 'wset': state.watch[d.k] = d.v; if (d.k === 'lang') { state.watch.c = 'all'; state.watch.lv = 'all'; } render(); break;
+    case 'mStart': startMatch(d.lang); break;
+    case 'mTap': matchTap(d.s, d.id); break;
   }
 });
 document.addEventListener('input', ev => {
@@ -1165,6 +1770,7 @@ document.addEventListener('change', async ev => {
     const k = t.dataset.s; const s = state.settings;
     if (k.startsWith('new-')) s.newPerDay[k.slice(4)] = Math.max(0, parseInt(t.value) || 0);
     else if (k === 'maxReviews') s.maxReviews = Math.max(10, parseInt(t.value) || 200);
+    else if (k === 'dailyGoal') s.dailyGoal = Math.min(500, Math.max(5, parseInt(t.value) || 20));
     else if (t.type === 'checkbox') s[k] = t.checked;
     else s[k] = t.value.trim();
     await saveSettings(); toast('Kaydedildi');
@@ -1173,6 +1779,14 @@ document.addEventListener('change', async ev => {
   if (t.id === 'importCsv' && t.files[0]) { await importCsv(t.files[0]); t.value = ''; }
 });
 document.addEventListener('keydown', ev => {
+  if (state.view === 'hlesson' && state.hl && ev.target.tagName !== 'INPUT') {
+    const H = state.hl;
+    if (H.phase === 'quiz' && H.picked === null && ['1', '2', '3', '4'].includes(ev.key)) { ev.preventDefault(); hAnswer(+ev.key - 1); }
+    else if (H.phase === 'quiz' && H.picked !== null && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); hContinue(); }
+    else if (H.phase === 'learn' && (ev.key === 'ArrowRight' || ev.key === 'Enter')) { ev.preventDefault(); const L = HL.find(x => x.id === H.id); if (H.i < L.items.length - 1) { H.i++; render(); } else hStartQuiz(); }
+    else if (H.phase === 'learn' && ev.key === 'ArrowLeft' && H.i > 0) { ev.preventDefault(); H.i--; render(); }
+    return;
+  }
   if (state.view !== 'study') return; const S = state.session; const r = curReview(); if (!S || !r) return;
   const inInput = ev.target.tagName === 'INPUT';
   if (inInput) { if (ev.key === 'Enter' && !ev.isComposing && ev.keyCode !== 229) { ev.preventDefault(); doCheck(false); } return; }
